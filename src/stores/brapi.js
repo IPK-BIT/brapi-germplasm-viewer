@@ -1,0 +1,66 @@
+import { writable } from 'svelte/store';
+
+/* @type {Writable<{{ 
+    additionalInfo: any|null,
+    externalReferences: Array<any>|null,
+    accessionNumber: string|null,
+    acquisitionDate: string|null,
+    biologicalStatusOfAccessionCode: string|null,
+    biologicalStatusOfAccessionDescription: string|null,
+    breedingMethodDbId: string|null,
+    breedingMethodName: string|null,
+    collection: string|null,
+    commonCropName: string|null,
+    countryOfOriginCode: string|null,
+    defaultDisplayName: string|null,
+    documentationURL: string|null,
+    donors: Array<any>|null,
+    genus: string|null,
+    germplasmDbId: string|null, 
+    germplasmName: string|null,
+    germplasmOrigin: Array<any>|null,
+    germplasmPUI: string|null,
+    germplasmPreprocessing: string|null,
+    instituteCode: string|null,
+    instituteName: string|null,
+    pedigree: string|null,
+    seedSource: string|null,
+    seedSourceDescription: string|null,
+    species: string|null,
+    speciesAuthority: string|null,
+    storageTypes: Array<any>|null,
+    subtaxa: string|null,
+    subtaxaAuthority: string|null,
+    synonyms: Array<any>|null,
+    taxonIds: Array<any>|null,
+}}>}
+*/
+export const germplasm = writable(undefined);
+
+
+/* @type {Writable<Array<{{
+    additionalInfo: any|null,
+    externalReferences: Array<any>|null,
+    germplasmDbId: string|null,
+    germplasmName: string|null,
+    crossDbId: string|null,
+    crossName: string|null,
+    locationDbId: string|null,
+    locationName: string|null,
+    observationUnitDbId: string|null,
+    observationUnitName: string|null,
+    observationUnitPUI: string|null,
+    observationUnitPosition: any|null,
+    programDbId: string|null,
+    programName: string|null,
+    seedLotDbId: string|null,
+    seedLotName: string|null,
+    studyDbId: string|null,
+    studyName: string|null,
+    treatments: Array<any>|null,
+    trialDbId: string|null,
+    trialName: string|null,
+    observations: Array<any>|null,
+}}>>}
+*/
+export const observationunits = writable([]);
